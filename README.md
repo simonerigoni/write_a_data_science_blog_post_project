@@ -28,14 +28,14 @@ The goal of this project is to put in practice the technical skills teached duri
 
 This project uses Python 3.15 and the most important packages are:
 
-* [NumPy](http://www.numpy.org/)
-* [Pandas](http://pandas.pydata.org)
-* [nltk](https://www.nltk.org/)
-* [scikit-learn](http://scikit-learn.org/stable/)
-* [Matplotlib](http://matplotlib.org/)
-* [seaborn](https://seaborn.pydata.org/)
-* [TextBlob](https://textblob.readthedocs.io/en/dev/)
-* WordCloud
+- [NumPy](http://www.numpy.org/)
+- [Pandas](http://pandas.pydata.org)
+- [nltk](https://www.nltk.org/)
+- [scikit-learn](http://scikit-learn.org/stable/)
+- [Matplotlib](http://matplotlib.org/)
+- [seaborn](https://seaborn.pydata.org/)
+- [TextBlob](https://textblob.readthedocs.io/en/dev/)
+- [WordCloud](https://amueller.github.io/word_cloud/)
 
 ## Data
 
@@ -106,7 +106,7 @@ On average the sentiment of the neighborhood given by the contextual sentences o
 
 In the [TODO.md](TODO.md) file you can find the list of tasks and ongoing activities.
 
-## Licensing and acknowledgements
+## Licensing and Acknowledgements
 
 Have a look at [LICENSE.md](LICENSE.md) and many thanks to [Airbnb](https://www.airbnb.com/) for the datasets and more information about the licensing of the data can be find [here](http://insideairbnb.com/about.html).
 
