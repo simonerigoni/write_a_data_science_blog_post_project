@@ -17,7 +17,7 @@ From the root of the repository, after `uv sync`:
 - `tests/test_jupyter_notebook.py`: a placeholder with no active test. Its notebook test is commented out.
 - `tests/test_visuals.py`: the heatmap writes its image.
 
-`tests/test_config.py` also has an `if __name__ == "__main__":` block, which is tested too.
+`src/config.py` also has an `if __name__ == "__main__":` block, which is tested too.
 
 ## Fixtures
 
