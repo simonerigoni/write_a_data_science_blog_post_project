@@ -4,6 +4,7 @@
 
 import os
 
+PROJECT_NAME = "write_a_data_science_blog_post_project"
 DATA_FOLDER = "data/"
 IMAGES_FOLDER = "images/"
 
@@ -37,6 +38,7 @@ def create_folders(folders=None):
 
 if __name__ == "__main__":
     print("Config")
+    print(f"{PROJECT_NAME = }")
     print(f"{DATA_FOLDER = }")
     print(f"{IMAGES_FOLDER = }")
 
