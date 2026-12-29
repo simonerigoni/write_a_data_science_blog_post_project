@@ -22,8 +22,13 @@ def test_create_folders():
     assert test_result
 
 
+def test_config_constants():
+    assert conf.PROJECT_NAME == "write_a_data_science_blog_post_project"
+
+
 # Printed by `python -m src.config`, in definition order.
 CONSTANTS = [
+    "PROJECT_NAME",
     "DATA_FOLDER",
     "IMAGES_FOLDER",
 ]
